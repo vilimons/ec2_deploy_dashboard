@@ -1,0 +1,54 @@
+# ------------------------
+# Terraform
+# ------------------------
+.terraform/
+*.tfstate
+*.tfstate.backup
+*.tfvars
+crash.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraform.lock.hcl
+
+# ------------------------
+# Python
+# ------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.env
+*.venv/
+env/
+venv/
+*.egg-info/
+dist/
+build/
+
+# ------------------------
+# Docker
+# ------------------------
+*.dockerfile
+docker-compose.override.yml
+docker-compose.override.yaml
+docker-compose.*.yml
+docker-compose.*.yaml
+
+# ------------------------
+# VSCode
+# ------------------------
+.vscode/
+.history/
+
+# ------------------------
+# OS
+# ------------------------
+.DS_Store
+Thumbs.db
+
+# ------------------------
+# Logs
+# ------------------------
+*.log
