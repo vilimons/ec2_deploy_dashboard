@@ -8,7 +8,7 @@ variable "security_group_id" {
 
 variable "instance_type" {
   type    = string
-  default = "t2.micro" # Free Tier
+  default = "t3.micro" # Free Tier
 }
 
 variable "key_name" {
